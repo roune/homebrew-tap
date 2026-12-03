@@ -10,6 +10,12 @@ class AgentMemory < Formula
   sha256 "d114c95e576639e51aaab1d304ff69cb83241cb6efcdc3891e93b5ad52badd93"
   license "PolyForm-Noncommercial-1.0.0"
 
+  bottle do
+    root_url "https://github.com/roune/homebrew-tap/releases/download/agent-memory-0.3.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "26e5a13f54b5233acd2e5e2f60ebb033eea016aa89a127cc77eeed4da3f6f45c"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "2cd26f80d0b9226311931da42cb8085bbf752357238c23ed16db3c2ac940bd28"
+  end
+
   depends_on "python@3.15"
 
   def install

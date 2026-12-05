@@ -11,6 +11,12 @@ class AgentMemory < Formula
   # The review page's stylesheet, Pico CSS, is MIT.
   license all_of: ["PolyForm-Small-Business-1.0.0", "MIT"]
 
+  bottle do
+    root_url "https://github.com/roune/homebrew-tap/releases/download/agent-memory-0.4.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "8f6e7b7f440fe328305f85e4bedd825362aab992ae1cf0ca85b25e3fa76a6713"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "9f34dfb14d0fb080dc4a1d38201d753e935b31c73ad55b685ab3c2494983d3f6"
+  end
+
   depends_on "python@3.15"
 
   def install
